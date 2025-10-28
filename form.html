@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Activity 3: Multi-line Text Entry</title>
+</head>
+<body>
+
+<h2>Activity 3: Multi-line Text Entry</h2>
+
+<FORM ACTION="#" METHOD="post">
+
+  <TABLE BORDER="0" CELLPADDING="5">
+    <TR>
+      <TD>Name:</TD>
+      <TD><INPUT TYPE="text" NAME="name" SIZE="35" MAXLENGTH="35" VALUE="---please type your name here---"></TD>
+    </TR>
+
+    <TR>
+      <TD>Email:</TD>
+      <TD><INPUT TYPE="text" NAME="email" SIZE="40" MAXLENGTH="40" VALUE="---please type your email here---"></TD>
+    </TR>
+
+    <TR>
+      <TD>Address:</TD>
+      <TD>
+        <TEXTAREA NAME="address" COLS="40" ROWS="4">---please type your full address here---</TEXTAREA>
+      </TD>
+    </TR>
+
+    <TR>
+      <TD>Postal Code:</TD>
+      <TD><INPUT TYPE="text" NAME="postal" SIZE="10" MAXLENGTH="10" VALUE="---postal code---"></TD>
+    </TR>
+
+    <!-- Internet-related questions -->
+    <TR>
+      <TD>1. How often do you use the Internet?</TD>
+      <TD><INPUT TYPE="text" NAME="internet-frequency" SIZE="40" VALUE="---e.g. daily, weekly, rarely---"></TD>
+    </TR>
+
+    <TR>
+      <TD>2. What do you mostly use the Internet for?</TD>
+      <TD><INPUT TYPE="text" NAME="internet-purpose" SIZE="40" VALUE="---e.g. study, work, entertainment---"></TD>
+    </TR>
+
+    <TR>
+      <TD>3. What is your favourite website?</TD>
+      <TD><INPUT TYPE="text" NAME="favourite-site" SIZE="40" VALUE="---please type here---"></TD>
+    </TR>
+
+    <TR>
+      <TD></TD>
+      <TD><INPUT TYPE="submit" VALUE="Submit Form"></TD>
+    </TR>
+  </TABLE>
+
+</FORM>
+
+<h2>Activity 4: Radio Button Questions</h2>
+
+<FORM ACTION="#" METHOD="post">
+
+  <!-- Question 1 -->
+  1. Do you like playing computer games?<br>
+  <INPUT TYPE="radio" NAME="q1" VALUE="Yes"> Yes
+  <INPUT TYPE="radio" NAME="q1" VALUE="No"> No
+  <br><br>
+
+  <!-- Question 2 -->
+  2. How much did you enjoy the 'Star Wars' Trilogy?<br>
+  <INPUT TYPE="radio" NAME="q2" VALUE="I enjoyed it"> I enjoyed it
+  <INPUT TYPE="radio" NAME="q2" VALUE="I did not enjoy it"> I did not enjoy it
+  <INPUT TYPE="radio" NAME="q2" VALUE="I have not seen it"> I have not seen it
+  <br><br>
+
+  <!-- Question 3 -->
+  3. Do you have an email address?<br>
+  <INPUT TYPE="radio" NAME="q3" VALUE="Yes"> Yes
+  <INPUT TYPE="radio" NAME="q3" VALUE="No"> No
+  <br><br>
+
+  <!-- Question 4 -->
+  4. Chocolate is delicious?<br>
+  <INPUT TYPE="radio" NAME="q4" VALUE="Strongly agree"> Strongly agree
+  <INPUT TYPE="radio" NAME="q4" VALUE="Agree"> Agree
+  <INPUT TYPE="radio" NAME="q4" VALUE="Neutral"> Neutral
+  <INPUT TYPE="radio" NAME="q4" VALUE="Disagree"> Disagree
+  <INPUT TYPE="radio" NAME="q4" VALUE="Strongly disagree"> Strongly disagree
+  <br><br>
+
+  <!-- Question 5 -->
+  5. Do you like programming?<br>
+  <INPUT TYPE="radio" NAME="q5" VALUE="Yes"> Yes
+  <INPUT TYPE="radio" NAME="q5" VALUE="No"> No
+  <br><br>
+
+  <!-- Question 6 -->
+  6. Do you use social media daily?<br>
+  <INPUT TYPE="radio" NAME="q6" VALUE="Yes"> Yes
+  <INPUT TYPE="radio" NAME="q6" VALUE="No"> No
+  <br><br>
+
+  <!-- Question 7 -->
+  7. Do you prefer working in a team or alone?<br>
+  <INPUT TYPE="radio" NAME="q7" VALUE="Team"> Team
+  <INPUT TYPE="radio" NAME="q7" VALUE="Alone"> Alone
+  <br><br>
+
+  <!-- Question 8 -->
+  8. Do you enjoy reading online articles?<br>
+  <INPUT TYPE="radio" NAME="q8" VALUE="Yes"> Yes
+  <INPUT TYPE="radio" NAME="q8" VALUE="No"> No
+  <br><br>
+
+  <INPUT TYPE="submit" VALUE="Submit Form">
+
+</FORM>
+
+<h2>Activity 5: Select Watches to Buy</h2>
+
+<FORM ACTION="#" METHOD="post">
+
+  <TABLE BORDER="1" CELLPADDING="5">
+    <TR>
+      <TH>Watch Type</TH>
+      <TH>Price </TH>
+      <TH>Select</TH>
+    </TR>
+
+    <TR>
+      <TD>Analog Watch</TD>
+      <TD>50</TD>
+      <TD><INPUT TYPE="checkbox" NAME="watch" VALUE="50"></TD>
+    </TR>
+
+    <TR>
+      <TD>Digital Watch</TD>
+      <TD>40</TD>
+      <TD><INPUT TYPE="checkbox" NAME="watch" VALUE="40"></TD>
+    </TR>
+
+    <TR>
+      <TD>Smart Watch</TD>
+      <TD>120</TD>
+      <TD><INPUT TYPE="checkbox" NAME="watch" VALUE="120"></TD>
+    </TR>
+
+    <TR>
+      <TD>Luxury Watch</TD>
+      <TD>250</TD>
+      <TD><INPUT TYPE="checkbox" NAME="watch" VALUE="250"></TD>
+    </TR>
+
+    <TR>
+      <TD>Sports Watch</TD>
+      <TD>75</TD>
+      <TD><INPUT TYPE="checkbox" NAME="watch" VALUE="75"></TD>
+    </TR>
+
+  </TABLE>
+
+  <BR>
+  <INPUT TYPE="submit" VALUE="Buy Selected Watches">
+
+</FORM>
+
+<h2>User Information Form</h2>
+
+<FORM ACTION="#" METHOD="post">
+
+  <!-- Title menu -->
+  <label for="title">Title:</label><br>
+  <SELECT NAME="title" ID="title">
+    <OPTION>Mr</OPTION>
+    <OPTION>Mrs</OPTION>
+    <OPTION>Miss</OPTION>
+    <OPTION>Ms</OPTION>
+    <OPTION>Dr</OPTION>
+  </SELECT>
+  <br><br>
+
+  <!-- Age menu -->
+  <label for="age">Age:</label><br>
+  <SELECT NAME="age" ID="age">
+    <OPTION>under 20 (&lt;19)</OPTION>
+    <OPTION>20—29</OPTION>
+    <OPTION>30—39</OPTION>
+    <OPTION>40—49</OPTION>
+    <OPTION>50—59</OPTION>
+    <OPTION>over 60 (60&gt;)</OPTION>
+  </SELECT>
+  <br><br>
+
+  <!-- Gender menu -->
+  <label for="gender">Gender:</label><br>
+  <SELECT NAME="gender" ID="gender">
+    <OPTION>Male</OPTION>
+    <OPTION>Female</OPTION>
+  </SELECT>
+  <br><br>
+
+  <!-- Status menu -->
+  <label for="status">Status:</label><br>
+  <SELECT NAME="status" ID="status">
+    <OPTION>Employed</OPTION>
+    <OPTION>Unemployed</OPTION>
+    <OPTION>Student</OPTION>
+  </SELECT>
+  <br><br>
+
+  <!-- Date of Birth scrolling menus -->
+  <label>Date of Birth:</label><br>
+
+  Day:<br>
+  <SELECT NAME="dob-day" SIZE="5">
+    <OPTION>1</OPTION><OPTION>2</OPTION><OPTION>3</OPTION><OPTION>4</OPTION>
+    <OPTION>5</OPTION><OPTION>6</OPTION><OPTION>7</OPTION><OPTION>8</OPTION>
+    <OPTION>9</OPTION><OPTION>10</OPTION><OPTION>11</OPTION><OPTION>12</OPTION>
+    <OPTION>13</OPTION><OPTION>14</OPTION><OPTION>15</OPTION><OPTION>16</OPTION>
+    <OPTION>17</OPTION><OPTION>18</OPTION><OPTION>19</OPTION><OPTION>20</OPTION>
+    <OPTION>21</OPTION><OPTION>22</OPTION><OPTION>23</OPTION><OPTION>24</OPTION>
+    <OPTION>25</OPTION><OPTION>26</OPTION><OPTION>27</OPTION><OPTION>28</OPTION>
+    <OPTION>29</OPTION><OPTION>30</OPTION><OPTION>31</OPTION>
+  </SELECT>
+  <br><br>
+
+  Month:<br>
+  <SELECT NAME="dob-month" SIZE="5">
+    <OPTION>January</OPTION><OPTION>February</OPTION><OPTION>March</OPTION><OPTION>April</OPTION>
+    <OPTION>May</OPTION><OPTION>June</OPTION><OPTION>July</OPTION><OPTION>August</OPTION>
+    <OPTION>September</OPTION><OPTION>October</OPTION><OPTION>November</OPTION><OPTION>December</OPTION>
+  </SELECT>
+  <br><br>
+
+  Year:<br>
+  <SELECT NAME="dob-year" SIZE="5">
+    <OPTION>1960</OPTION><OPTION>1961</OPTION><OPTION>1962</OPTION><OPTION>1963</OPTION>
+    <OPTION>1964</OPTION><OPTION>1965</OPTION><OPTION>1966</OPTION><OPTION>1967</OPTION>
+    <OPTION>1968</OPTION><OPTION>1969</OPTION><OPTION>1970</OPTION><OPTION>1971</OPTION>
+    <OPTION>1972</OPTION><OPTION>1973</OPTION><OPTION>1974</OPTION><OPTION>1975</OPTION>
+    <OPTION>1976</OPTION><OPTION>1977</OPTION><OPTION>1978</OPTION><OPTION>1979</OPTION>
+    <OPTION>1980</OPTION><OPTION>1981</OPTION><OPTION>1982</OPTION><OPTION>1983</OPTION>
+    <OPTION>1984</OPTION><OPTION>1985</OPTION><OPTION>1986</OPTION><OPTION>1987</OPTION>
+    <OPTION>1988</OPTION><OPTION>1989</OPTION><OPTION>1990</OPTION><OPTION>1991</OPTION>
+    <OPTION>1992</OPTION><OPTION>1993</OPTION><OPTION>1994</OPTION><OPTION>1995</OPTION>
+    <OPTION>1996</OPTION>
+  </SELECT>
+  <br><br>
+
+  <INPUT TYPE="submit" VALUE="Submit Form">
+
+</FORM>
+
+</body>
+</html>
